@@ -1,7 +1,7 @@
 /* --- 1. CSS VARIABLES & RESET --- */
 :root {
-    --primary-color: #004aad; /* Professional Blue */
-    --accent-color: #d93025;  /* Alert Red */
+    --primary-color: #004aad;
+    --accent-color: #d93025;
     --dark-text: #333;
     --light-bg: #f4f4f4;
     --white: #ffffff;
@@ -17,7 +17,11 @@ body {
     line-height: 1.6;
 }
 
-/* --- 2. HEADER & NAVIGATION --- */
+/* --- LINKS STYLING --- */
+a { text-decoration: none; color: inherit; }
+a:hover { color: var(--primary-color); }
+
+/* --- HEADER & NAVIGATION --- */
 header {
     background: var(--white);
     border-bottom: 4px solid var(--primary-color);
@@ -32,10 +36,7 @@ header {
     justify-content: space-between;
 }
 
-.logo-container {
-    text-align: center;
-    padding: 20px;
-}
+.logo-container { text-align: center; padding: 20px; }
 
 .logo {
     font-size: 2.5rem;
@@ -54,20 +55,15 @@ nav {
 
 nav a {
     color: white;
-    text-decoration: none;
     padding: 10px 20px;
     font-weight: bold;
     transition: 0.3s;
 }
 
-nav a:hover { background: var(--primary-color); }
+nav a:hover { background: var(--primary-color); color: white; }
 
-/* --- 3. HERO SECTION (Featured Article) --- */
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
-}
+/* --- HERO SECTION --- */
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
 
 .hero {
     display: grid;
@@ -76,9 +72,8 @@ nav a:hover { background: var(--primary-color); }
     margin-bottom: 40px;
 }
 
-.hero-main {
-    position: relative;
-}
+.hero-link { display: block; text-decoration: none; color: inherit; }
+.hero-link:hover .hero-text { background: #fff; }
 
 .hero-img {
     width: 100%;
@@ -95,6 +90,7 @@ nav a:hover { background: var(--primary-color); }
     margin-right: 20px;
     position: relative;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
 }
 
 .tag {
@@ -106,10 +102,10 @@ nav a:hover { background: var(--primary-color); }
     border-radius: 3px;
 }
 
-/* --- 4. MAIN CONTENT GRID --- */
+/* --- MAIN CONTENT GRID --- */
 .content-grid {
     display: grid;
-    grid-template-columns: 3fr 1fr; /* 3 parts news, 1 part sidebar */
+    grid-template-columns: 3fr 1fr;
     gap: 30px;
 }
 
@@ -120,6 +116,13 @@ nav a:hover { background: var(--primary-color); }
     font-size: 1.5rem;
 }
 
+/* Styles spécifiques pour les liens-cartes */
+.article-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
 .article-card {
     background: var(--white);
     display: flex;
@@ -128,10 +131,15 @@ nav a:hover { background: var(--primary-color); }
     padding: 15px;
     border-radius: 5px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-    transition: transform 0.2s;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.article-card:hover { transform: translateY(-3px); }
+.article-link:hover .article-card { 
+    transform: translateY(-3px); 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.article-link:hover h4 { color: var(--primary-color); }
 
 .card-img {
     width: 200px;
@@ -140,7 +148,7 @@ nav a:hover { background: var(--primary-color); }
     border-radius: 3px;
 }
 
-/* --- 5. SIDEBAR & FACT CHECK --- */
+/* --- SIDEBAR --- */
 .sidebar-box {
     background: var(--white);
     padding: 20px;
@@ -149,15 +157,10 @@ nav a:hover { background: var(--primary-color); }
     border-top: 3px solid var(--accent-color);
 }
 
-.fact-check-item {
-    border-bottom: 1px solid #eee;
-    padding: 10px 0;
-}
+.sidebar-box a { color: var(--dark-text); }
+.sidebar-box a:hover { color: var(--primary-color); text-decoration: underline; }
 
-.verdict-true { color: green; font-weight: bold; }
-.verdict-false { color: red; font-weight: bold; }
-
-/* --- 6. FOOTER --- */
+/* --- FOOTER --- */
 footer {
     background: #222;
     color: #ccc;
@@ -177,7 +180,7 @@ footer {
     margin-top: 10px;
 }
 
-/* Responsive Design */
+/* Responsive */
 @media (max-width: 768px) {
     .hero, .content-grid { grid-template-columns: 1fr; }
     .article-card { flex-direction: column; }
