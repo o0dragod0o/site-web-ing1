@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Global Insight - News Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <span id="date-display">Loading date...</span>
+            <span>Subscribe | Login</span>
+        </div>
+        <div class="logo-container">
+            <div class="logo">The Global Insight</div>
+            <p>Truth. Clarity. Integrity.</p>
+        </div>
+        <nav>
+            <a href="#">World</a>
+            <a href="#">Politics</a>
+            <a href="#">Technology</a>
+            <a href="#">Environment</a>
+            <a href="#">Opinion</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <div class="hero-main">
+                <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80" alt="News Image" class="hero-img">
+                <div class="hero-text">
+                    <span class="tag">Breaking News</span>
+                    <h2>Global Summit Reaches Historic Agreement on Climate Action</h2>
+                    <p>World leaders have gathered to sign a pivotal accord that promises to reduce carbon emissions by 40% over the next decade. Read our full analysis.</p>
+                </div>
+            </div>
+            
+            <div class="hero-side">
+                <div class="sidebar-box">
+                    <h3>Trending Now</h3>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li style="margin-bottom: 10px;"><strong>Tech:</strong> New AI regulations proposed by the EU.</li>
+                        <li style="margin-bottom: 10px;"><strong>Markets:</strong> Stocks rally as inflation numbers drop.</li>
+                        <li style="margin-bottom: 10px;"><strong>Science:</strong> Mars rover sends back new panoramic photos.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="content-grid">
+            
+            <main>
+                <h3 class="section-title">Latest Articles</h3>
+
+                <article class="article-card">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80" alt="Tech" class="card-img">
+                    <div class="article-content">
+                        <span class="tag" style="background-color: #004aad;">Technology</span>
+                        <h4>The Future of Remote Work: 2025 Outlook</h4>
+                        <p>As digital nomad visas become more common, how are major corporations adapting to a decentralized workforce?</p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <img src="https://images.unsplash.com/photo-1572949645841-094f3a9c4c94?auto=format&fit=crop&w=400&q=80" alt="Education" class="card-img">
+                    <div class="article-content">
+                        <span class="tag" style="background-color: #28a745;">Education</span>
+                        <h4>Universities Shift Focus to Practical Skills</h4>
+                        <p>A new report suggests that higher education is pivoting towards vocational training to meet job market demands.</p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=80" alt="Editorial" class="card-img">
+                    <div class="article-content">
+                        <span class="tag" style="background-color: #6c757d;">Editorial</span>
+                        <h4>Opinion: Why Local Journalism Matters More Than Ever</h4>
+                        <p>In an era of global information overload, community stories are being left behind. Here is why we need to fix that.</p>
+                    </div>
+                </article>
+            </main>
+
+            <aside>
+                <div class="sidebar-box">
+                    <h3 class="section-title">Fact Check Tool</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 15px;">We verify viral claims so you don't have to.</p>
+                    
+                    <div class="fact-check-item">
+                        <p><strong>Claim:</strong> The moon is made of green cheese.</p>
+                        <span class="verdict-false">VERDICT: FALSE</span>
+                    </div>
+                    
+                    <div class="fact-check-item" style="margin-top: 10px;">
+                        <p><strong>Claim:</strong> Honey never spoils.</p>
+                        <span class="verdict-true">VERDICT: TRUE</span>
+                    </div>
+
+                    <button onclick="launchFactCheck()" class="cta-button" style="width: 100%; margin-top: 15px; text-align:center;">Access Tool</button>
+                </div>
+
+                <div class="sidebar-box">
+                    <h3>Multimedia</h3>
+                    <p>Watch our latest investigative documentary.</p>
+                    <div style="background: #000; height: 150px; display: flex; align-items: center; justify-content: center; color: white; margin-top: 10px;">
+                        [Video Player Placeholder]
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <h3>Support Independent Journalism</h3>
+            <p style="max-width: 600px; margin: 0 auto 20px auto;">
+                "The Global Insight" is dedicated to bringing you unbiased, fact-checked news from around the world. 
+                Help us keep our mission alive.
+            </p>
+            <a href="#" class="cta-button">Become a Subscriber</a>
+            <a href="#" class="cta-button" style="background: transparent; border: 1px solid white;">Contact Investors</a>
+            
+            <p style="margin-top: 40px; font-size: 0.8rem;">&copy; 2025 The Global Insight. Created for Class 11 Project.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
